@@ -1,0 +1,2 @@
+invalid_record
+sara,192.168.1.15,UNKNOWN
